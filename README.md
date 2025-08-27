@@ -20,7 +20,7 @@ CurrenSee is a real-time currency exchange application built with Flutter. It pr
 - **UI Components:** Material Design & Cupertino Widgets
 
 ## 📸 Screenshots
-*(Add images or GIFs showcasing the app features.)*
+![image alt](https://github.com/DeveloperMujtaba22/CurrenSee-App/blob/9403812804ff4e5c6770d7d41b1b89109b276eea/CurrenSee-App-Image.png)
 
 ## 🏗️ Installation
 1. **Clone the Repository:**
